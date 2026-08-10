@@ -15,7 +15,7 @@
 \LoadClass{article}
 %-----------------------------------------------------------------------------%
 % Adjust line spread
-\linespread{1.1}
+\linespread{1.0925}
 % Adjust page margins
 \def\@verticalMargin{0.5in}
 \def\@horizontalMargin{0.5in}
