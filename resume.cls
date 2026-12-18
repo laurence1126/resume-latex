@@ -167,13 +167,13 @@
 %-----------------------------------------------------------------------------%
 % Settings for title formats
 \ifthenelse{\equal{\@resumeSytle}{cmu}}{
-    \titleformat{\section}[hang]{\centering}{}{0em}{}[
+    \titleformat{\section}[hang]{\centering\bf}{}{0em}{}[
         \vspace{-0.7\baselineskip}\rule{\columnwidth}{0.75pt}\vspace{-0.2\baselineskip}\nolinebreak
         \ifthenelse{\equal{\sectionName}{ADDITIONAL INFORMATION}}{\vspace{\@vspaceInstitution}}{}
     ]
     % parameters: {space left}{space above}{space below}[space remain on the right]
     \titlespacing{\section}{0em}{\@vspaceSection}{-\@vspaceInstitution}[0em]
-    \NewDocumentCommand{\institution}{m O{} O{} m}{\ifthenelse{\equal{#2}{}}{\vspace{\@vspaceInstitution}\MakeUppercase{#1} #3\hfill #4}{\vspace{\@vspaceInstitution}\MakeUppercase{#1} (#2) #3\hfill #4}}
+    \NewDocumentCommand{\institution}{m O{} O{} m}{\ifthenelse{\equal{#2}{}}{\vspace{\@vspaceInstitution}\textbf{\MakeUppercase{#1}} #3\hfill #4}{\vspace{\@vspaceInstitution}\textbf{\MakeUppercase{#1}} (#2) #3\hfill #4}}
 }{
     \titleformat{\section}[hang]{\large\bf}{}{0em}{}[\vspace{-0.7\baselineskip}\rule{\columnwidth}{1pt}\vspace{-0.2\baselineskip}]
     % parameters: {space left}{space above}{space below}[space remain on the right]
