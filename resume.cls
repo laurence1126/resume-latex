@@ -15,16 +15,16 @@
 \LoadClass{article}
 %-----------------------------------------------------------------------------%
 % Adjust line spread
-\linespread{1.0925}
+\linespread{1.08}
 % Adjust page margins
 \def\@verticalMargin{0.5in}
 \def\@horizontalMargin{0.5in}
 % Adjust vertical space after personal information
 \def\@vspaceTail{-0.8\baselineskip}
 % Adjust vertical spaces before section headings
-\def\@vspaceSection{0.5\baselineskip}
+\def\@vspaceSection{0.4\baselineskip}
 % Adjust vertical spaces before institution lines for CMU style
-\def\@vspaceInstitution{0.7\baselineskip}
+\def\@vspaceInstitution{0.6\baselineskip}
 %-----------------------------------------------------------------------------%
 % Input command for name (required)
 \newcommand{\name}[1]{\author{#1}}
