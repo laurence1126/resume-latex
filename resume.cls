@@ -167,7 +167,7 @@
 %-----------------------------------------------------------------------------%
 % Settings for title formats
 \ifthenelse{\equal{\@resumeSytle}{cmu}}{
-    \titleformat{\section}[hang]{\centering\bf}{}{0em}{}[
+    \titleformat{\section}[hang]{\centering}{}{0em}{}[
         \vspace{-0.7\baselineskip}\rule{\columnwidth}{0.75pt}\vspace{-0.2\baselineskip}\nolinebreak
         \ifthenelse{\equal{\sectionName}{ADDITIONAL INFORMATION}}{\vspace{\@vspaceInstitution}}{}
     ]
